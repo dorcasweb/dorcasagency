@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dorcasagency.dorcastiti081.workers.dev/sitemap.xml
