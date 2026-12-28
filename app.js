@@ -202,8 +202,8 @@ const R = {
   deliverables: () => [
     ['Email production', 'Template and campaign design in Figma, built in the client platform, with copy written alongside you when needed.', ['Campaign design and builds', 'Figma email designs', 'Reusable email templates', 'Copy written with you or around yours'], '48 to 72 hours'],
     ['Lifecycle marketing', 'The automated emails that earn while you sleep, planned and wired with the right triggers.', ['Welcome flows', 'Abandoned-cart flows', 'Post-purchase flows', 'Win-back flows'], 'Delivery date agreed at scoping'],
-    ['CRM automation', 'Workflows in the platforms your clients already use, such as HubSpot and GoHighLevel.', ['Workflow setup', 'Lead nurturing sequences', 'Segmentation and tagging'], 'Delivery date agreed at scoping'],
-    ['Technical implementation', 'The behind-the-scenes setup that makes the emails land and track properly.', ['Platform and store integrations', 'Forms and tracking', 'Deliverability checks: authentication, list hygiene, sender reputation'], 'Delivery date agreed at scoping'],
+    ['CRM automation', 'Workflows in the platforms your clients already use, such as HubSpot and GoHighLevel.', ['Pipeline setup', 'Workflow setup', 'Lead nurturing sequences', 'Segmentation and tagging'], 'Delivery date agreed at scoping'],
+    ['Technical implementation', 'The behind-the-scenes setup that makes the emails land and track properly.', ['Platform migrations', 'Platform and store integrations', 'Forms and tracking', 'Deliverability checks: authentication, list hygiene, sender reputation'], 'Delivery date agreed at scoping'],
     ['Ongoing support', 'A steady hand on the calendar once the first project goes well.', ['Monthly campaigns', 'Performance reporting for clients', 'Flow upkeep and testing'], 'Agreed in a monthly scope']
   ].map((s) => `<div class="cc"><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map((x) => `<li>${x}</li>`).join('')}</ul><span class="tg">${s[3]}</span></div>`).join(''),
   engage: () => [
